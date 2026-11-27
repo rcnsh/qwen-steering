@@ -7,7 +7,7 @@
     "deploy": "test -f viewer/data/meta.json && cf deploy"
   },
   "devDependencies": {
-    "cf": "^1.0.0-beta.32",
-    "wrangler": "^4.161.0"
+    "cf": "^1.0.0-rc.6",
+    "wrangler": "^4.168.0"
   }
 }
